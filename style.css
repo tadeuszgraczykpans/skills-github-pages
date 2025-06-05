@@ -1,0 +1,15 @@
+body {
+    background-color: rgb(201, 190, 233);
+    color: blue;
+}
+
+
+.tekst_1 {
+    margin-top: 2rem;
+}
+
+.img_1 {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    border-top: 3px solid red;
+}
